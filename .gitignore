@@ -1,0 +1,15 @@
+Library/
+Temp/
+Logs/
+UserSettings/
+Builds/
+.vs/
+.idea/
+*.sln*
+*.csproj
+*.user
+*.meta
+*.zip
+*.dll
+*.exe
+.env*
